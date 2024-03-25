@@ -30,7 +30,7 @@ This architecture allows leveraging the unique capabilities of cutting-edge mode
 ### Distributed Inference
 To support large model deployments like CodeLlama 34B within cost constraints, Snail employs distributed model parallelism using llama.cpp. This highly optimized C++ engine allows sharding a model's parameters across multiple low-power devices (e.g. Orange Pi) and performing efficient distributed inference.
 
-Custom Vulkan kernels are used to further accelerate the computation on the ARM CPU architectures of these devices. This creates a scalable and fault-tolerant model inference cluster.
+Custom Vulkan kernels **will be** used to further accelerate the computation on the ARM CPU architectures of these devices. This creates a scalable and fault-tolerant model inference cluster.
 
 ## Getting Started
 
