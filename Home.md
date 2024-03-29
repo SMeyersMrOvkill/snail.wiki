@@ -7,9 +7,17 @@ Instead of relying on a single large model, Snail employs a novel approach of mo
 
 This architecture allows leveraging the unique capabilities of cutting-edge models while maintaining simplicity in the user interface. Users interact through a prompt-based interface and receive structured responses integrating insights from the different sub-models.
 
+## Important Links
+
+[Server-Worker Interaction](Server_Worker_Interaction)
+
 ## Architecture
 
 ### Model Zoo
+**Cerebrum 8x7b** - Our conversational expert. Good generalist, always free for everyone.
+
+**Starling 7b** - Our only bot designed to be unmodified and free, forever. Anyone may message Starling for a response. **LINK COMING SOON**
+
 **Yarn-Mistral-64k** - A large language model with an extended context window, acting as the core orchestrator. It handles intent understanding, dispatching subtasks, maintaining conversational state and synthesis of the final response.
 
 **CodeLlama 34B** - Specialized in code generation tasks. Responsible for producing overall code structure, logic flow and pseudocode based on the user's prompt.
