@@ -1,4 +1,13 @@
+
+![snail1](https://github.com/SMeyersMrOvkill/snail/assets/67448564/339d191b-bb54-4ac0-8fc7-bf49562da520)
+
 # Server-Worker Interaction
+
+## Authors
+
+Human Operator: Samuel L Meyers
+
+Primary AI: Cerebrum 8x7b
 
 ## Notes
 
