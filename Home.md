@@ -14,7 +14,7 @@ This architecture allows leveraging the unique capabilities of cutting-edge mode
 ## Architecture
 
 ### Model Zoo
-**Cerebrum 8x7b** - Our conversational expert. Good generalist, always free for everyone.
+**Cerebrum 8x7b** - Our conversational expert. Good generalist, always free for everyone. [LINK](https://displaying-cope-a-gave.trycloudflare.com/api)
 
 **Starling 7b** - Our only bot designed to be unmodified and free, forever. Anyone may message Starling for a response. **LINK COMING SOON**
 
